@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
 ! TimeUpdated: 2026-11-28
-! 规则数量: 5661
+! 规则数量: 5670
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -733,6 +733,7 @@
 ||7ryx7ph5y.com^
 ||7s7bvoungt.com^
 ||7s8z7w24u.com^
+||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
@@ -1210,6 +1211,7 @@
 ||avpr.cn^
 ||avqb7vrufi.com^
 ||awcecrod.com^
+||awej1m7rwu.com^
 ||awp8r0f7q.com^
 ||ax.*.ifeng.com^
 ||ax.ifeng.com^
@@ -1367,6 +1369,7 @@
 ||bickiron92.com^
 ||biconcave27.top^
 ||bikemanw.com^
+||bimbutzhlm.icu^
 ||binaqathh.com^
 ||bio39rx7p0.com^
 ||bistoury55.com^
@@ -1732,6 +1735,7 @@
 ||cyu6bl939o.com^
 ||cz16vlh0la.com^
 ||czeqjvr.com^
+||czeudfxm.com^
 ||czt4gnz57.com^
 ||d-test.39.net^
 ||d.8181zx.com^
@@ -2059,6 +2063,7 @@
 ||enwwlcrxi.com^
 ||eo2eaqg5no.com^
 ||epalepnn55.com^
+||epfbzwz7ni.com^
 ||ephothuwi.com^
 ||eq9qnbh53.com^
 ||eqcwxenk7.com^
@@ -3987,6 +3992,7 @@
 ||qa2bdtwm7h.com^
 ||qab0m5irus.com^
 ||qayjvrxso.com^
+||qbicp2n4d4.com^
 ||qbxxi23a2.com^
 ||qbyngdjq8g.com^
 ||qc1.cheshipin.com^
@@ -4026,6 +4032,7 @@
 ||qirloith.com^
 ||qirqritp.com^
 ||qiv532lr6.com^
+||qixw9yf7wy.com^
 ||qiydigatu.com^
 ||qiyeb.iaskbus.com^
 ||qiyegongqiu1.qiyegongqiu.com^
@@ -4320,6 +4327,7 @@
 ||sdd.hi1718.com^
 ||sdgugmgkcwtaij.com^
 ||sdnc.top^
+||sdveio8xk2.com^
 ||seaquake54.com^
 ||secondly74.com^
 ||secretaire97.com^
@@ -5139,6 +5147,7 @@
 ||wvxi9jbnt.com^
 ||wvzd.cn^
 ||wwavo59q3.com^
+||wwyheoyifctigp.com^
 ||wwyoqaf3g.com^
 ||wx33a.com^
 ||wx6hczwhh.com^
