@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-11-28
-! 规则数量: 5670
+! TimeUpdated: 2026-11-29
+! 规则数量: 5681
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -185,6 +185,7 @@
 ||1aa0yygqst.com^
 ||1adi9wenq.com^
 ||1bdy5sl4fc.com^
+||1boicxhlf.com^
 ||1bsb5sic0.com^
 ||1buu1.penyouw.com^
 ||1chtx8re2.com^
@@ -451,6 +452,7 @@
 ||4djkbk96r4.com^
 ||4e0jpheoi1.com^
 ||4eyn3s9wj.com^
+||4f1z98lfk.com^
 ||4f8g9foqwy.com^
 ||4fd0jlybx.com^
 ||4grqz7x6z3.com^
@@ -717,6 +719,7 @@
 ||7k4c36c1r.com^
 ||7klc3u75r.com^
 ||7kqn7qz4g4.com^
+||7kyqz7yew.com^
 ||7lavkpncj.com^
 ||7magjd84rd.com^
 ||7mus3aqqv.com^
@@ -835,6 +838,7 @@
 ||93txjw4rt2.com^
 ||94gjh3cedn.com^
 ||94lm.com^
+||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
 ||9613gwqee.com^
@@ -997,6 +1001,7 @@
 ||a8ougj16a.com^
 ||a8qwjt7dwi.com^
 ||a8wqu3fbmk.com^
+||a9i8pbrx1.com^
 ||aa.gushiwen.org^
 ||aa.xiangxiangmf.com^
 ||aa2hzrmu9.com^
@@ -3218,6 +3223,7 @@
 ||lkwj.cn^
 ||ll.gxsky.com^
 ||ll4d0puaa2.com^
+||llc9tfy4r.com^
 ||lle6t62id.com^
 ||lllencim.com^
 ||llmb.cn^
@@ -3434,6 +3440,7 @@
 ||mm.jbzj.com^
 ||mm.nwell.net^
 ||mm.paizi.net^
+||mmawgksv3.com^
 ||mn3hdpe1y.com^
 ||mnnmnn.com^
 ||mnwor.xuanlishi.com^
@@ -3788,6 +3795,7 @@
 ||p78vz5tcho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
+||p8v8ww8rs.com^
 ||p99c3kwxg.com^
 ||pa4u6c6lqv.com^
 ||paintbrush27.top^
@@ -3828,6 +3836,7 @@
 ||periscope73.com^
 ||periscope80.com^
 ||permissible67.com^
+||permutation63.com^
 ||pfac2u4n5.com^
 ||pfh01c50p.com^
 ||pfk94y5ke.com^
@@ -4537,6 +4546,7 @@
 ||thuk8hg48.com^
 ||thvptb.icu^
 ||ti1nmd09a.com^
+||tibjwishrj.icu^
 ||tigfvdr.com^
 ||tightrope23.com^
 ||tizdfz.icu^
@@ -5575,6 +5585,7 @@
 ||zgttfnkcztzpjc.com^
 ||zgzxm.weathercn.com^
 ||zh4qnnf63.com^
+||zh8h597h9.com^
 ||zhifupaypay.com^
 ||zhihu.xmcimg.com^
 ||zhizhizhizhi.oss-*.aliyuncs.com^
