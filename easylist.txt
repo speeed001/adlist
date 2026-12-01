@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-11-29
-! 规则数量: 5681
+! TimeUpdated: 2026-12-01
+! 规则数量: 5696
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -520,6 +520,7 @@
 ||57573zubo36833.com^
 ||57l2ng6r91.com^
 ||588677.xyz^
+||58nr3b795t.com^
 ||591520.xyz^
 ||595image.com^
 ||59j22m33n.com^
@@ -867,6 +868,7 @@
 ||9fum.ifeng.com^
 ||9g3yx40s6.com^
 ||9ge9rc85r.com^
+||9gq160veo.com^
 ||9h4lchgwh.com^
 ||9i5x05ovp7.com^
 ||9j9gc694o4.com^
@@ -1193,6 +1195,7 @@
 ||apricot48.com^
 ||aq0vs4ftni.com^
 ||aqc.gucheng.com^
+||aqu61vxb4.com^
 ||archetype32.top^
 ||arithmetic48.top^
 ||arullelb.com^
@@ -1984,6 +1987,7 @@
 ||e7x2ccuv9.com^
 ||e81j0an3d.com^
 ||e90m7tos2.com^
+||e9569c4ylc.com^
 ||e9zrvermi.com^
 ||ead2qybt9e.com^
 ||eap.big5.enorth.com.cn^
@@ -2214,6 +2218,7 @@
 ||fmnmuuo7c.com^
 ||fmnoaqebhe.com^
 ||fnrvva9u4z.com^
+||fnrx51ueo.com^
 ||fnsdycspg.com^
 ||foolhardy76.com^
 ||foremost57.top^
@@ -2633,6 +2638,7 @@
 ||hg237nbher.com^
 ||hgruknobpq.com^
 ||hh.jiankang.com^
+||hh0vv1yh7i.com^
 ||hhba03201kdh.com^
 ||hhba03210kdh.com^
 ||hhba03211kdh.com^
@@ -2693,6 +2699,7 @@
 ||hthelulyq.com^
 ||htjkgmxcg.com^
 ||htlwbn.icu^
+||htsqbw.com^
 ||huanle97.com^
 ||humiliatedaboveboardwho.com^
 ||hunzlj.icu^
@@ -2826,6 +2833,7 @@
 ||inequation23.com^
 ||infamouscomer.com^
 ||information43.com^
+||injsbwqug6.com^
 ||innveu2ji6.com^
 ||ino4637d0.com^
 ||inone517.com^
@@ -3488,6 +3496,7 @@
 ||multiplication29.top^
 ||multiplicator98.com^
 ||multiplier47.top^
+||multiply06.com^
 ||musclesaskewfeeding.com^
 ||muxc8wxhv.com^
 ||mv3yrsh593.com^
@@ -3735,6 +3744,7 @@
 ||op1z5h5171.com^
 ||opendsp.vip^
 ||operation67.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -4119,6 +4129,7 @@
 ||r1owcxiy50.com^
 ||r27y52dd7.com^
 ||r30vhf31sv.com^
+||r3qyp7j9t4.com^
 ||r40xff8q48.com^
 ||r44r4l5na1.com^
 ||r45jho6ug.com^
@@ -4180,6 +4191,7 @@
 ||rf10b9mq8.com^
 ||rf23ecvf4.com^
 ||rf7wv5iip.com^
+||rfi50ystf0.com^
 ||rfk2ddbh9.com^
 ||rg338ne0rt.com^
 ||rgaagnida.com^
@@ -4361,6 +4373,7 @@
 ||shipment30.top^
 ||shiyaokejishanghai.com^
 ||shiyiyuefalkjui.com^
+||shkxmeeweunguz.com^
 ||show.kc.taotaosou.com^
 ||shxubwa.xyz^
 ||shzzzz.dftoutiao.com^
@@ -4958,6 +4971,7 @@
 ||vophiptv.com^
 ||vovvrpueuffrjw.com^
 ||vpeebbq.com^
+||vptosc3zro.com^
 ||vpw1lig85.com^
 ||vpx4fmj4z6.com^
 ||vpxyw6rbv3.com^
@@ -5448,6 +5462,7 @@
 ||yiunpfniv.com^
 ||yjigiv1ic.com^
 ||yk9t90dlfx.com^
+||ykevhhz9x.com^
 ||ykfqztvfj.com^
 ||yktj.yzz.cn^
 ||ykxwn.com^
