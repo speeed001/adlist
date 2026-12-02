@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-01
-! 规则数量: 5696
+! TimeUpdated: 2026-12-02
+! 规则数量: 5710
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -280,6 +280,7 @@
 ||26yj3wme9q.com^
 ||27ocdto914.com^
 ||283.laobanfa.com^
+||28fszdygm6.com^
 ||29ruu0q5p.com^
 ||29zle9rx4.com^
 ||2agmk5mh07.com^
@@ -548,6 +549,7 @@
 ||5enhjla7z.com^
 ||5eyal1g5a9.com^
 ||5f1qyi04vz.com^
+||5fth4fidc4.com^
 ||5hdz1gnue.com^
 ||5hebtbbgbo.com^
 ||5hffr1p22j.com^
@@ -567,6 +569,7 @@
 ||5ntq14y5y.com^
 ||5p35xkp1p.com^
 ||5p478n58i9.com^
+||5pziu06m3k.com^
 ||5qnyx6k5w.com^
 ||5qpogztzt.com^
 ||5sghirlr5b.com^
@@ -673,6 +676,7 @@
 ||6uw4lcf0qu.com^
 ||6vspt720xf.com^
 ||6w4ix4bxz1.com^
+||6x0gmnmz4.com^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
 ||6zc7gvmavf.com^
@@ -712,6 +716,7 @@
 ||7g6p21pmm.com^
 ||7g761j2nc.com^
 ||7hc5zpcv6.com^
+||7hls4nizt.com^
 ||7ho8oc3svg.com^
 ||7istqn6fh.com^
 ||7iwxojx1s.com^
@@ -985,6 +990,7 @@
 ||a2.xinhuanet.com^
 ||a2pfs5k90i.com^
 ||a2put.chinaz.com^
+||a2qdbb2eoa.com^
 ||a3.jandan.net^
 ||a4bbltm3u2.com^
 ||a4j126meg3.com^
@@ -2214,6 +2220,7 @@
 ||fl4md7mm8.com^
 ||fl7i15bxzr.com^
 ||fldlxx.icu^
+||fly0g99vw.com^
 ||fmfrht.icu^
 ||fmnmuuo7c.com^
 ||fmnoaqebhe.com^
@@ -2756,6 +2763,7 @@
 ||i7bqmgn87.com^
 ||i7kawpnwhb.com^
 ||i7xkqmhjw.com^
+||i82jic36v.com^
 ||i96wgz4nmy.com^
 ||i97wqa881u.com^
 ||i9oyj14fq.com^
@@ -2976,6 +2984,7 @@
 ||josqdb7jn4.com^
 ||jotedd.icu^
 ||jozx7iukw8.com^
+||jp3a3a6nzf.com^
 ||jp532fdo5.com^
 ||jpg1.oss-cn-beijing.aliyuncs.com^
 ||jpgupp8mi.com^
@@ -3105,6 +3114,7 @@
 ||kheejcqnll.com^
 ||kheivutb.com^
 ||kiuee8.com^
+||kiuys812v6.com^
 ||kj4gddo30.com^
 ||kje9v2ic57.com^
 ||kjewt01aa.com^
@@ -3492,6 +3502,7 @@
 ||mttpsy6666.cc^
 ||mudguard68.com^
 ||mukkoiigam.com^
+||multinomial25.com^
 ||multiple46.top^
 ||multiplication29.top^
 ||multiplicator98.com^
@@ -4294,6 +4305,7 @@
 ||s.zixuntop.com^
 ||s002o2hkg.com^
 ||s00hv1jp8.com^
+||s038i8oe9r.com^
 ||s0khf11i8.com^
 ||s0p6s02x28.com^
 ||s1.dugoogle.com^
@@ -4524,6 +4536,7 @@
 ||tcyudzjp.com^
 ||tdlop7tsme.com^
 ||tdlqxdwwpptpli.com^
+||te4k34oqgm.com^
 ||tebv.cn^
 ||tech.jiukang.org^
 ||tecraccimk.com^
@@ -5510,6 +5523,7 @@
 ||ywnrqpd.xyz^
 ||ywxc.net^
 ||yx1.managershare.com^
+||yxgpywaskxbogz.com^
 ||yxtmums.com^
 ||yxwg21lyyn.com^
 ||yy17173.dtime.com^
