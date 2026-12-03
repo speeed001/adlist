@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-02
-! 规则数量: 5710
+! TimeUpdated: 2026-12-03
+! 规则数量: 5720
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -427,6 +427,7 @@
 ||444223564.xyz^
 ||44b2zlch5q.com^
 ||44ipavmq2n.com^
+||45myi5mxf.com^
 ||4667gwyg1.com^
 ||46q8oxohlt.com^
 ||46y7erj0mw.com^
@@ -497,6 +498,7 @@
 ||4y13js.work^
 ||4yduy53ik.com^
 ||4z48fqo12n.com^
+||4z6d2u4uu.com^
 ||4zm6p17ppr.com^
 ||5.ccutu.com^
 ||5.gzfenda.com^
@@ -1018,6 +1020,7 @@
 ||aa52jm08ly.com^
 ||aa7hzjsow.com^
 ||aaa.tumanyi.com^
+||aar2axdd3.com^
 ||aaxggkj.com^
 ||ab.cnbanbao.com^
 ||ab.rejushe.com^
@@ -3427,8 +3430,10 @@
 ||mhlxxxekfd.com^
 ||mhmciof8ef.com^
 ||mhukzoikt.com^
+||mhw00qjpn.com^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mias92zmaf.com^
 ||microscope9.com^
 ||microwave97.com^
@@ -3811,6 +3816,7 @@
 ||p5regbg09.com^
 ||p5si0mu8u7.com^
 ||p66jed4iv.com^
+||p6kw8oizo.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
@@ -4047,6 +4053,7 @@
 ||qf21yrnmnk.com^
 ||qf51ho9qtz.com^
 ||qfc4ac1f6.com^
+||qfc8iw6zn.com^
 ||qgckb3ov46.com^
 ||qgreedreau.com^
 ||qgvvtce98.com^
@@ -4399,6 +4406,7 @@
 ||sky.dunsuan.com^
 ||sl2qzbsn5.com^
 ||sledgehammer09.com^
+||slprwfs5k.com^
 ||slz99md2o.com^
 ||smkqwa.icu^
 ||smqg05dab.com^
@@ -5084,6 +5092,7 @@
 ||w97nv5ibv4.com^
 ||w9cvyte89.com^
 ||w9p70nort.com^
+||wackighuqaposf.com^
 ||waioidmwg.com^
 ||waj301k9sb.com^
 ||waly7k3sg3.com^
@@ -5154,6 +5163,7 @@
 ||wneia.iaskhot.com^
 ||wo30sg1orn.com^
 ||wo6h5tx8w.com^
+||wondering12.com^
 ||wowad.wow-classic.com^
 ||wpsxwkz.com^
 ||wq26xa0tr.com^
