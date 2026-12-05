@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-04
-! 规则数量: 5731
+! TimeUpdated: 2026-12-05
+! 规则数量: 5742
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -375,6 +375,7 @@
 ||3f1l3f80xm.com^
 ||3f6e7oacgi.com^
 ||3fcu1sqox2.com^
+||3fqhf6ti2.com^
 ||3g0p5hjwa.com^
 ||3hfmrv8d45.com^
 ||3hg6yh6h0.com^
@@ -390,6 +391,7 @@
 ||3lbqpzrlmz.com^
 ||3llzzztmz.com^
 ||3lxk4afsb.com^
+||3n8jw0lox.com^
 ||3nopvvhju5.com^
 ||3o6a7kbcwo.com^
 ||3p8801.co^
@@ -750,6 +752,7 @@
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
+||7v53dxikm.com^
 ||7w7kditsz.com^
 ||7xi9g1.com1.z0.glb.clouddn.com^
 ||7xjdieyglr.com^
@@ -1225,6 +1228,7 @@
 ||atpm.cn^
 ||attainder41.com^
 ||attendant36.top^
+||atuxgizstgpwkl.com^
 ||auynumt.com^
 ||avpr.cn^
 ||avqb7vrufi.com^
@@ -1887,6 +1891,7 @@
 ||dizziness47.com^
 ||djname.info^
 ||djs.baomihua.com^
+||djtrwjhlz.com^
 ||djx3um1my.com^
 ||dkaon1jjeo.com^
 ||dkkm83qokh.com^
@@ -2328,6 +2333,7 @@
 ||g4d2cox74f.com^
 ||g4dgp989f.com^
 ||g4z8712756.com^
+||g5by4yd5y.com^
 ||g5xu1dslr6.com^
 ||g64njjhyh.com^
 ||g66ryy88z.com^
@@ -2798,6 +2804,7 @@
 ||ifb33zuqc.com^
 ||ifnb6hfem.com^
 ||ifvk56ft9o.com^
+||igidx20u6.com^
 ||ihbkqdj55.com^
 ||ihhuyvugv.com^
 ||ii1.chajiaotong.com^
@@ -2971,6 +2978,7 @@
 ||jibn12.jintang114.org^
 ||jieshengsz.com^
 ||jixgkxfhfp.icu^
+||jixgylusaz.icu^
 ||jiz4pa4hu.com^
 ||jj5zwmzcze.com^
 ||jjl4eob8mm.com^
@@ -3336,6 +3344,7 @@
 ||lwoffilapu.com^
 ||lwrmft.icu^
 ||lwvz4vwkc8.com^
+||lxrc3jul4.com^
 ||lxting.com^
 ||lyajuchnb.com^
 ||lyk35otqfm.com^
@@ -4518,6 +4527,7 @@
 ||t19olm6fd.com^
 ||t1ufw6nz5f.com^
 ||t298jlqqf.com^
+||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
 ||t4s8t6p39.com^
@@ -4666,6 +4676,7 @@
 ||tringrod.com^
 ||trlzqly.com^
 ||trombone48.com^
+||trouble54.com^
 ||trouupjeu.com^
 ||trowel03.com^
 ||trowel67.com^
