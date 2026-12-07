@@ -1,4 +1,4 @@
-||translate.googleapis.com^$dnsrewrite=8.137.102.117
-||translate.google.com^$dnsrewrite=8.137.102.117
-||translate-pa.googleapis.com^$dnsrewrite=8.137.102.117
-||jnn-pa.googleapis.com^$dnsrewrite=8.137.102.117
+||translate.googleapis.com^$dnsrewrite=8.134.173.202
+||translate.google.com^$dnsrewrite=8.134.173.202
+||translate-pa.googleapis.com^$dnsrewrite=8.134.173.202
+||jnn-pa.googleapis.com^$dnsrewrite=8.134.173.202
