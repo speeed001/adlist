@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-08
-! 规则数量: 5773
+! TimeUpdated: 2026-12-09
+! 规则数量: 5781
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -249,6 +249,7 @@
 ||1vd2esrss.com^
 ||1wo2fytcws.com^
 ||1wxj1q0wo5.com^
+||1x15x8gcn.com^
 ||1y55vfy87.com^
 ||1zdywcgmlt.com^
 ||1zw5kzrzjm.com^
@@ -688,6 +689,7 @@
 ||6vspt720xf.com^
 ||6w4ix4bxz1.com^
 ||6x0gmnmz4.com^
+||6xegvp2jai.com^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
 ||6zc7gvmavf.com^
@@ -883,6 +885,7 @@
 ||9dl3w12u5.com^
 ||9ep0z3su1e.com^
 ||9eys3zjja.com^
+||9f0v3lpzag.com^
 ||9fcoh811c.com^
 ||9fum.ifeng.com^
 ||9g3yx40s6.com^
@@ -1946,6 +1949,7 @@
 ||dnminullwq.com^
 ||dnnxq2b16.com^
 ||do7gsv4xsf.com^
+||dofmwousyu.icu^
 ||dogwood96.com^
 ||donwgdsqq.com^
 ||dorgnh.icu^
@@ -2129,6 +2133,7 @@
 ||eutrnfnm.com^
 ||eux6eonqhd.com^
 ||evidence20.com^
+||evpp1ve9p.com^
 ||evpxl9a8h.com^
 ||evrmwlh0dl.com^
 ||evycvuy.icu^
@@ -4324,6 +4329,7 @@
 ||rvbavxtjy.icu^
 ||rvdkjn.icu^
 ||rw56y62bgg.com^
+||rwh65noknu.com^
 ||rwhyrlb8r2.com^
 ||rwilwcovop.icu^
 ||rwjfbjhktsftpe.com^
@@ -4467,6 +4473,7 @@
 ||spatula91.com^
 ||spatula93.top^
 ||spcode.baidu.com^
+||specific34.com^
 ||spellbind33.com^
 ||spnuninugr.com^
 ||sprinkler69.com^
@@ -4553,6 +4560,7 @@
 ||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
+||t2yaew3kt1.com^
 ||t4s8t6p39.com^
 ||t57u6anx2.com^
 ||t5a64j1v4.com^
