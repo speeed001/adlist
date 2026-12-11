@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-10
-! 规则数量: 5786
+! TimeUpdated: 2026-12-11
+! 规则数量: 5791
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -885,6 +885,7 @@
 ||9ck9umcyvt.com^
 ||9dehzr5d2i.com^
 ||9dl3w12u5.com^
+||9e09x6pgkh.com^
 ||9ep0z3su1e.com^
 ||9eys3zjja.com^
 ||9f0v3lpzag.com^
@@ -1578,6 +1579,7 @@
 ||c7bijgz6zr.com^
 ||c81.ipanocloud.com^
 ||c8q27tqnaw.com^
+||c8usy2ixx.com^
 ||c918sslye.com^
 ||c9pgryrmt4.com^
 ||ca.yangshengtv.com^
@@ -2460,6 +2462,7 @@
 ||gk1.582582.com^
 ||gk1.zjbiz.net^
 ||gkhergik.com^
+||gkhvwn.com^
 ||gklsfigkom.com^
 ||gkryjuqq3.com^
 ||gkuresx.com^
@@ -4420,6 +4423,7 @@
 ||seductive37.top^
 ||seijlfsx.com^
 ||semicircle59.com^
+||seminar87.com^
 ||senior82.com^
 ||sentiment39.top^
 ||sf5yzh4yqz.com^
@@ -4454,6 +4458,7 @@
 ||sledgehammer09.com^
 ||slprwfs5k.com^
 ||slz99md2o.com^
+||smashing64.com^
 ||smkqwa.icu^
 ||smqg05dab.com^
 ||smuc.cnnfootballclub.com^
