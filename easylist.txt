@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-11
-! 规则数量: 5791
+! TimeUpdated: 2026-12-12
+! 规则数量: 5798
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -328,6 +328,7 @@
 ||2p3ebtxsp.com^
 ||2pbskwnni.com^
 ||2pqma2nuv.com^
+||2q09zlupl7.com^
 ||2r1jqii2c.com^
 ||2r2zhs64a7.com^
 ||2s5rm8cz8p.com^
@@ -669,6 +670,7 @@
 ||6mdgv1kmj.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6n2443d64.com^
 ||6n528aywi9.com^
 ||6o04ylee62.com^
 ||6o2k80jf8w.com^
@@ -1183,6 +1185,7 @@
 ||ajvznxaox.com^
 ||ak7ko01zs.com^
 ||akcuqkr.com^
+||akh4js54f.com^
 ||akuohvb4u.com^
 ||al.newxue.com^
 ||al1n6v56m.com^
@@ -1551,6 +1554,7 @@
 ||c.tvsou.com^
 ||c0leri9om.com^
 ||c0nmelm3y2.com^
+||c0udfslov.com^
 ||c0xz0b2dy.com^
 ||c1.4qx.net^
 ||c1.chajiaotong.com^
@@ -4248,6 +4252,7 @@
 ||rescission77.top^
 ||reservation35.top^
 ||resource.baomihua.com^
+||restroom23.com^
 ||retrieval-bd.duote.com^
 ||reversible68.com^
 ||revocation30.com^
@@ -5415,6 +5420,7 @@
 ||xmgi1tqka.com^
 ||xnemz1rc5j.com^
 ||xnm4x0ali.com^
+||xnnz4zl7q.com^
 ||xnrinp.icu^
 ||xo2ra1fu7.com^
 ||xo60kab7yv.com^
@@ -5526,6 +5532,7 @@
 ||ybcnvqf.cn^
 ||ycglik.icu^
 ||ycikokryl.com^
+||ycrzo5n1vj.com^
 ||yczl5qg8jr.com^
 ||ydeyivh.xyz^
 ||ydholdred.com^
