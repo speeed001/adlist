@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-14
-! 规则数量: 5814
+! TimeUpdated: 2026-12-15
+! 规则数量: 5824
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -23,6 +23,7 @@
 ||06evyxnibl.com^
 ||06f2egypr.com^
 ||06hkgn0jl3.com^
+||06t61ogyqt.com^
 ||078pwrxpbg.com^
 ||08137tabw.com^
 ||086123.xyz^
@@ -638,6 +639,7 @@
 ||68tkaiaji.com^
 ||6a4oabslx.com^
 ||6acupxubky.com^
+||6aerim5udv.com^
 ||6aontlsdf.com^
 ||6aoodbdx94.com^
 ||6aqqzbehy.com^
@@ -670,6 +672,7 @@
 ||6lpm5zq6t3.com^
 ||6mdf9teiz.com^
 ||6mdgv1kmj.com^
+||6mfdtibxf1.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
 ||6n2443d64.com^
@@ -1822,6 +1825,7 @@
 ||d6gsujd8v.com^
 ||d6odox96rf.com^
 ||d6y6etzkk.com^
+||d7hjyj6s02.com^
 ||d7rn5gu7i2.com^
 ||d7w6tvhhww.com^
 ||d7ynwsj5l.com^
@@ -2340,6 +2344,7 @@
 ||fxab9iuprt.com^
 ||fxjs.2541.com^
 ||fy1vifdn5.com^
+||fyaxqe5gn.com^
 ||fyi1v4fcw3.com^
 ||fyosies.icu^
 ||fz1j7l8n2.com^
@@ -3233,6 +3238,7 @@
 ||l5pv793tm.com^
 ||l6906qxga.com^
 ||l6h17ybxe.com^
+||l7n5uc7at.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
 ||l9moubljmc.com^
@@ -3642,6 +3648,7 @@
 ||ndd3wvq0cw.com^
 ||ndhfz9zw2.com^
 ||ndpfxnu.com^
+||nduvmxrh.com^
 ||necessitate22.com^
 ||nehpjdjqbafnvm.com^
 ||nenlnl.icu^
@@ -3997,6 +4004,7 @@
 ||precipice55.com^
 ||prelude69.com^
 ||prescription55.top^
+||prescription64.com^
 ||pretension48.top^
 ||preuquqre.com^
 ||prndgif.com^
@@ -5136,6 +5144,7 @@
 ||w18.9939.com^
 ||w19lu17a2.com^
 ||w1irjtvdt4.com^
+||w2byxi37n.com^
 ||w2q5p09n8.com^
 ||w2qyyljk71.com^
 ||w3.ting55.com^
@@ -5430,6 +5439,7 @@
 ||xkverkik38.com^
 ||xlekg58lub.com^
 ||xlljnxnyhrprhw.com^
+||xlppzplwridpru.com^
 ||xlx2ddw4f.com^
 ||xmggucgmy.com^
 ||xmgi1tqka.com^
