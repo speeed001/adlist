@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
 ! TimeUpdated: 2026-12-16
-! 规则数量: 5834
+! 规则数量: 5836
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -3027,6 +3027,7 @@
 ||jixgkxfhfp.icu^
 ||jixgylusaz.icu^
 ||jiz4pa4hu.com^
+||jj0vthns6k.com^
 ||jj5zwmzcze.com^
 ||jjl4eob8mm.com^
 ||jjnyzeck.icu^
@@ -3802,6 +3803,7 @@
 ||og2ebeuxa.com^
 ||og7231kq7.com^
 ||ogpdgve4v.com^
+||oh4jvaxpas.com^
 ||ohdaqtkuvnt.in^
 ||ohlanaizn.com^
 ||oi0wm8b09.com^
