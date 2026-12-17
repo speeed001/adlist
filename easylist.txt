@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-16
-! 规则数量: 5836
+! TimeUpdated: 2026-12-17
+! 规则数量: 5844
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -756,6 +756,7 @@
 ||7mxn77h4vr.com^
 ||7na721c64.com^
 ||7nb71ub2xi.com^
+||7ndwfkyel.com^
 ||7nwt5qq78.com^
 ||7oavaac8i.com^
 ||7p03iazo3n.com^
@@ -1251,6 +1252,7 @@
 ||atm.youku.com^
 ||ato.tooopen.com^
 ||atpm.cn^
+||atpobfe1y.com^
 ||attainder41.com^
 ||attendant36.top^
 ||atuxgizstgpwkl.com^
@@ -1741,6 +1743,7 @@
 ||cpxzyul.com^
 ||cq2f5kn85c.top^
 ||cq5nsp7kya.com^
+||cqdkxp5fh.com^
 ||cqg8zmtt3.com^
 ||cqoqpcc.icu^
 ||crayon.meishichina.com^
@@ -1778,6 +1781,7 @@
 ||cvmnq9cre.com^
 ||cvpl9qbz6.com^
 ||cvpovse.com^
+||cwi7dgpfj.com^
 ||cxafybp.com^
 ||cxgfq.pinlue.com^
 ||cxsh.cn.com^
@@ -3852,6 +3856,7 @@
 ||overboard27.com^
 ||overcoat55.top^
 ||overflow33.com^
+||overnight22.com^
 ||overture34.top^
 ||ovgadhtcyvak.in^
 ||owqbirykia.com^
@@ -4968,6 +4973,7 @@
 ||uzrtgekpw.com^
 ||uzsp2p4ca8.com^
 ||uzt7ud70j1.com^
+||uzyywphj4.com^
 ||v0su9ogte.com^
 ||v0v9ko8q4.com^
 ||v1.19purify.com^
@@ -5003,6 +5009,7 @@
 ||vbjmrh.cn^
 ||vbunpfvdn.com^
 ||vbw3q6jxn.com^
+||vcbqs4tmw.com^
 ||vchhgjkbod.icu^
 ||vclunl.icu^
 ||vcsc1fp2f.com^
@@ -5685,6 +5692,7 @@
 ||z2uyyp069d.com^
 ||z3uf7yie2f.com^
 ||z3vkcnj9f.com^
+||z49u4h2o5.com^
 ||z4tnhm97b.com^
 ||z5c4tnjw6p.com^
 ||z5mw4v9g1a.com^
