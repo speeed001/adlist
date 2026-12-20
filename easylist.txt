@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-19
-! 规则数量: 5863
+! TimeUpdated: 2026-12-20
+! 规则数量: 5874
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -167,6 +167,7 @@
 ||136ckqmwc.com^
 ||137ioe2krr.com^
 ||13afemc28.com^
+||13ymospvsp.com^
 ||148a0hqnen.com^
 ||151xrobgqz.com^
 ||154.7.80.158^
@@ -565,6 +566,7 @@
 ||5edrgrnqg.com^
 ||5enhjla7z.com^
 ||5eyal1g5a9.com^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5fth4fidc4.com^
 ||5hdz1gnue.com^
@@ -821,6 +823,7 @@
 ||8fdmj67f5e.com^
 ||8feichai.com^
 ||8fjklyd4os.com^
+||8ftw3tdxgs.com^
 ||8g2a7mifv.com^
 ||8gptk28oag.com^
 ||8h6oiw0uo.com^
@@ -1475,6 +1478,7 @@
 ||bp44bqnvdb.com^
 ||bp8mct71pn.com^
 ||bphzzzguoqrnxu.com^
+||bpk4w2ulox.com^
 ||bpucmkg.com^
 ||bqmbcznkaz.icu^
 ||bqplydkjst.com^
@@ -1994,6 +1998,7 @@
 ||ds.ruanwengfa.com^
 ||ds1.kaijia.com^
 ||ds8k3y2d5n.com^
+||dsaki8cere.com^
 ||dshsnxfcjwdhpe.com^
 ||dsm3y3tl4.com^
 ||dsp.ali213.net^
@@ -2759,6 +2764,7 @@
 ||hqo0k12qs.com^
 ||hqvldtiayuvrho.com^
 ||hqvrvageaf.com^
+||hr9ybtxgwv.com^
 ||hrhojxbkc2.com^
 ||hrmwxu.com^
 ||hrro55g56.com^
@@ -2940,6 +2946,7 @@
 ||iry7addri8.com^
 ||is16yobjh7.com^
 ||is5qd8sk7a.com^
+||isrh8hj675.com^
 ||isthmus08.top^
 ||isthmus72.com^
 ||itkdb58mo.com^
@@ -3050,6 +3057,7 @@
 ||jlpfbhmefcthbk.com^
 ||jlulrz094u.com^
 ||jm3uvitq0.com^
+||jmg2fg667l.com^
 ||jnes2uutqu.com^
 ||jnlenb.icu^
 ||jnno9y1a9.com^
@@ -3653,6 +3661,7 @@
 ||naivety48.com^
 ||nannvshuo.com^
 ||nar17stuqf.com^
+||nauseated06.com^
 ||naxqhla.com^
 ||nb4ds7c13d.com^
 ||nb5a7g5r1.com^
@@ -4376,6 +4385,7 @@
 ||rstqbtoqrxbvpk.com^
 ||rt36a6gqfk.com^
 ||rt5x78mhcq.com^
+||rt6zaunou7.com^
 ||rta4z4ncsl.com^
 ||rtdjpmi.com^
 ||rthijnsymshxxi.com^
@@ -4741,6 +4751,7 @@
 ||tnze.cn^
 ||toaadwh.icu^
 ||toaster22.com^
+||tobjobbnmi.icu^
 ||tocologist44.top^
 ||tofqldmutnvdda.com^
 ||tomharrph.com^
