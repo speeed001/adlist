@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
-! TimeUpdated: 2026-12-27
-! 规则数量: 5574
+! TimeUpdated: 2026-12-29
+! 规则数量: 5587
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -191,6 +191,7 @@
 ||1buu1.penyouw.com^
 ||1chtx8re2.com^
 ||1cimslrk3.com^
+||1ea6hxuvxo.com^
 ||1ehioxpqe.com^
 ||1f0l.top^
 ||1fp9k4zrm.com^
@@ -918,6 +919,7 @@
 ||9rkh7nbaj.com^
 ||9s3g5vd8or.com^
 ||9sgckbc7e.com^
+||9skt5zqres.com^
 ||9soefyenw.com^
 ||9t9r2tkr9.com^
 ||9tlfy3rrh.com^
@@ -1170,6 +1172,7 @@
 ||airport89.com^
 ||airsick32.com^
 ||aiwen.cc^
+||aiyangquans8.cn^
 ||ajazaci.icu^
 ||ajc1d0k4nr.com^
 ||ajhwwlye.com^
@@ -1731,6 +1734,7 @@
 ||csgkj.com^
 ||csnsqykc0.com^
 ||csom844jkc.com^
+||csowgaef7f.com^
 ||cspb1.5w5w.com^
 ||css.juqingba.cn^
 ||css.zmjm.com^
@@ -2254,6 +2258,7 @@
 ||fqwv7k7ex.com^
 ||fraction05.com^
 ||fracture46.com^
+||fragrance96.com^
 ||free-cdn.oss-cn-shanghai.aliyuncs.com^
 ||freesia45.top^
 ||freshet40.top^
@@ -2482,6 +2487,7 @@
 ||gqwu.cn^
 ||gr8psejq9.com^
 ||graduate59.com^
+||graduation34.com^
 ||gralqithd.com^
 ||granbbkzs3.com^
 ||grinder15.top^
@@ -2573,6 +2579,7 @@
 ||h1yfrt.com^
 ||h27aq0mc6.com^
 ||h2m1op6zw.com^
+||h2qusyzac3.com^
 ||h32rbpk7ne.com^
 ||h40q9nv18.com^
 ||h4soqcsrp5.com^
@@ -2671,6 +2678,8 @@
 ||hnlghkmp.icu^
 ||hnveehmeh.com^
 ||hoamt60fa.com^
+||hoeishbniy.icu^
+||hoeishbniy.top^
 ||hohmanrtit.com^
 ||holmesmind.com^
 ||holxlriacffphq.com^
@@ -3159,6 +3168,7 @@
 ||l6906qxga.com^
 ||l6h17ybxe.com^
 ||l7n5uc7at.com^
+||l83ag8vxw.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
 ||l9moubljmc.com^
@@ -3257,6 +3267,7 @@
 ||lpalartra.com^
 ||lparnaro.com^
 ||lpdm1k14h.com^
+||lpiiqi.cn^
 ||lpuqhego.com^
 ||lpxyrjholunvdk.com^
 ||lq72mfje7.com^
@@ -3616,6 +3627,7 @@
 ||nvb0nqwjif.com^
 ||nvbrfj.icu^
 ||nvgst8gvjy.com^
+||nw5di44rrt.com^
 ||nwhdrmll9l.com^
 ||nwholf.icu^
 ||nwq7zxf6jt.com^
@@ -3760,6 +3772,7 @@
 ||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
+||p6p5ux6ki.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
