@@ -1,6 +1,6 @@
 ! Title: easylistchinalite-dns
 ! TimeUpdated: 2026-12-29
-! 规则数量: 5587
+! 规则数量: 5599
 ! Description: easylistchina精简
 
 ||003store.com^
@@ -44,6 +44,7 @@
 ||0e9knynfb.com^
 ||0elq99i0w.com^
 ||0etmx4b4o.com^
+||0f8zvjr1i.com^
 ||0fs3mb0hh7.com^
 ||0fs6pe6w0j.com^
 ||0grzr3u2t.com^
@@ -760,6 +761,7 @@
 ||7s8z7w24u.com^
 ||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
+||7tze4m2zx.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
@@ -1041,6 +1043,7 @@
 ||aar2axdd3.com^
 ||aaxggkj.com^
 ||ab.cnbanbao.com^
+||ab.hc23.com^
 ||ab.rejushe.com^
 ||ab1bhie0c.com^
 ||ab3de9.gamersky.com^
@@ -1786,6 +1789,7 @@
 ||d1129ldr7.com^
 ||d13jhr4vol1304.cloudfront.net^
 ||d15cjcet1djbmv.cloudfront.net^
+||d1w62cjqn.com^
 ||d2c1htpgj.com^
 ||d2pfd8w05h.com^
 ||d3h02f4xol.com^
@@ -2271,6 +2275,7 @@
 ||frzlftr9y.com^
 ||fsfptzxqdvvnze.com^
 ||fsmnmorgb.com^
+||fspglsm.com^
 ||fsxpdfugtwrzde.com^
 ||fsxqfjkg.com^
 ||ft114i56v.com^
@@ -2675,6 +2680,7 @@
 ||hlbitfukldzbrk.com^
 ||hlq07cj71c.com^
 ||hluraiwoy.com^
+||hlzmour.com^
 ||hnlghkmp.icu^
 ||hnveehmeh.com^
 ||hoamt60fa.com^
@@ -2797,6 +2803,7 @@
 ||ii4mju7bta.com^
 ||ii632z81q4.com^
 ||iia1.pikacn.com^
+||ikldjra.com^
 ||iklparx8i.com^
 ||ikr42qvlg.com^
 ||ikuaiquwan6.com^
@@ -3511,6 +3518,7 @@
 ||n0zwlat83.com^
 ||n12rk1r9h.com^
 ||n1yy6blznk.com^
+||n205l0wlt.com^
 ||n2bqyqg5u3.com^
 ||n2ivsbik2.com^
 ||n2m8u4ae9.com^
@@ -3662,6 +3670,7 @@
 ||o522zsxbgf.com^
 ||o5y2zd1lq8.com^
 ||o8agbq0qwm.com^
+||o8aztu8uc.com^
 ||o9gvxuj9t6.com^
 ||o9m5znv8ta.com^
 ||oa83fs5udz.com^
@@ -4799,6 +4808,7 @@
 ||v1.phb123.com^
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
+||v13hm902a.com^
 ||v15j7fju9.com^
 ||v2bo21e4k.com^
 ||v2e5kim4o.com^
@@ -4865,6 +4875,7 @@
 ||vhdvjc.com^
 ||vhjjbdxycpdfrg.com^
 ||vhk1icmps.com^
+||vhmrgc9ve.com^
 ||vhwrju18p.com^
 ||vhxahf.icu^
 ||vid12031hl.com^
@@ -5540,6 +5551,7 @@
 ||zolcot122t.com^
 ||zoom.zshu.net^
 ||zotdqyanon.icu^
+||zotduwunoc.icu^
 ||zp8roiukic.com^
 ||zpgb.cn^
 ||zptfrxoaumxhnu.com^
